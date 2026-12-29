@@ -1,16 +1,77 @@
-# React + Vite
+# TASKER
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[Português](#português) | [English](#english)
 
-Currently, two official plugins are available:
+## Português
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Gerenciador de tarefas desenvolvido como TCC do curso técnico em Desenvolvimento de Sistemas.
 
-## React Compiler
+### Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Cadastrar, listar, editar e excluir tarefas
+- Filtrar por tipo: Estudo, Urgente, Evento, Lembrete e Financeiro
 
-## Expanding the ESLint configuration
+### Tecnologias
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Front-end:** React, React Router e Vite
+- **Back-end:** Python e Flask
+- **Banco de dados:** MySQL
+
+### Como rodar
+
+Você precisa ter Node.js, Python e MySQL instalados.
+
+1. Com o MySQL ligado, importe o arquivo `banco.sql` (ele cria o banco `db_tasker`).
+2. Se o seu MySQL tiver outro usuário ou senha, ajuste o arquivo `db_connect.py`.
+3. Instale as dependências:
+   ```
+   pip install -r requirements.txt
+   npm install
+   ```
+4. Em um terminal, inicie a API:
+   ```
+   npm run api
+   ```
+5. Em outro terminal, inicie o front-end:
+   ```
+   npm run dev
+   ```
+6. Abra no navegador o endereço mostrado pelo `npm run dev`.
+
+## English
+
+Task management web application built with React, Vite, Flask, and MySQL. It was developed as the final project of a technical course in Systems Development.
+
+### Features
+
+- Create, list, edit, and delete tasks
+- Filter by type: Study, Urgent, Event, Reminder, and Finance
+
+### Tech stack
+
+- **Front end:** React, React Router, and Vite
+- **Back end:** Python and Flask
+- **Database:** MySQL
+
+### Getting started
+
+You need Node.js, Python, and MySQL installed.
+
+1. With MySQL running, import `banco.sql` (it creates the `db_tasker` database).
+2. If your MySQL uses a different user or password, update `db_connect.py`.
+3. Install the dependencies:
+   ```
+   pip install -r requirements.txt
+   npm install
+   ```
+4. In one terminal, start the API:
+   ```
+   npm run api
+   ```
+5. In another terminal, start the front end:
+   ```
+   npm run dev
+   ```
+6. Open the address shown by `npm run dev` in your browser.
+
+The application interface is in Portuguese.
